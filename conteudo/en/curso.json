@@ -1,21 +1,21 @@
 {
   "id": "prof2030-base",
   "lang": "en",
-  "url": "https://linnoff88-dev.github.io/arckhe-/en/",
+  "url": "https://linnoff88-dev.github.io/arckhe-prof2030-base/arckhe-/en/",
   "nome": "Trusting what AI builds",
   "sub": "Professional 2030 · Common Core",
   "volta": {
     "t": "Professional 2030 Area",
-    "href": "https://linnoff88-dev.github.io/arckhe-/"
+    "href": "https://linnoff88-dev.github.io/arckhe-prof2030-base/arckhe-/"
   },
   "lado_card": {
     "rot": "Lab company",
     "t": "Horizonte Distribuidora",
     "texto": "A fictional company with planted flaws, the same one in all five courses. Lessons 4 and 8 use it.",
     "link": "Open the lab",
-    "href": "https://linnoff88-dev.github.io/arckhe-/"
+    "href": "https://linnoff88-dev.github.io/arckhe-prof2030-base/arckhe-/"
   },
-  "rodape": "ARCKHÉ AI · open and free content · ARCKHÉ Learning v7.2 format · <a href=\"https://linnoff88-dev.github.io/arckhe-/\">Professional 2030</a> · <a href=\"https://ARCKHÉ AI/\">ARCKHÉ AI</a> · <a href=\"https://www.ARCKHÉ AI/cursos/336-profissional-2030-base-comum-confiar-no-que-a-ia-constroi-8-aulas/\">This course's page on ARCKHÉ AI</a> · <a href=\"https://www.ARCKHÉ AI/aprender-inteligencia-artificial/\">Guide: how to learn AI</a>",
+  "rodape": "ARCKHÉ AI · open and free content · ARCKHÉ Learning v7.2 format · <a href=\"https://linnoff88-dev.github.io/arckhe-prof2030-base/arckhe-/\">Professional 2030</a> · <a href=\"https://ARCKHÉ AI/\">ARCKHÉ AI</a> · <a href=\"https://www.ARCKHÉ AI/cursos/336-profissional-2030-base-comum-confiar-no-que-a-ia-constroi-8-aulas/\">This course's page on ARCKHÉ AI</a> · <a href=\"https://www.ARCKHÉ AI/aprender-inteligencia-artificial/\">Guide: how to learn AI</a>",
   "videos": {},
   "inicio": {
     "kicker": "Professional 2030 · Common Core · 8 lessons",
@@ -24,7 +24,7 @@
     "cta": "Start with lesson 1",
     "cta2": {
       "t": "See the Professional 2030 program",
-      "href": "https://linnoff88-dev.github.io/arckhe-/"
+      "href": "https://linnoff88-dev.github.io/arckhe-prof2030-base/arckhe-/"
     },
     "capa_alt": "Trusting what AI builds — Professional 2030, Common Core. A professional examines an app on a laptop with a magnifying glass.",
     "numeros": [
@@ -69,13 +69,13 @@
       {
         "t": "Part of Professional 2030",
         "itens": [
-          "This course is the Common Core of <a href=\"https://linnoff88-dev.github.io/arckhe-/\">Professional 2030</a>, an open ARCKHÉ program. Each track will have ARCKHÉ certification; details soon. It is a qualification certificate, not a regulated profession.",
-          "<a href=\"https://linnoff88-dev.github.io/arckhe-/\">Common Core: Trusting what AI builds</a> (this course)",
-          "<a href=\"https://linnoff88-dev.github.io/arckhe-/\">AI Consultant</a>: for the owner and the board",
-          "<a href=\"https://linnoff88-dev.github.io/arckhe-/\">AI Auditor</a>: risk assessment and triage",
-          "<a href=\"https://linnoff88-dev.github.io/arckhe-/\">AI Mentor</a>: managers who build",
-          "<a href=\"https://linnoff88-dev.github.io/arckhe-/\">AI Trainer</a>: teams and leaders",
-          "<a href=\"https://linnoff88-dev.github.io/arckhe-/\">Lab: Horizonte Distribuidora</a>"
+          "This course is the Common Core of <a href=\"https://linnoff88-dev.github.io/arckhe-prof2030-base/arckhe-/\">Professional 2030</a>, an open ARCKHÉ program. Each track will have ARCKHÉ certification; details soon. It is a qualification certificate, not a regulated profession.",
+          "<a href=\"https://linnoff88-dev.github.io/arckhe-prof2030-base/arckhe-/\">Common Core: Trusting what AI builds</a> (this course)",
+          "<a href=\"https://linnoff88-dev.github.io/arckhe-prof2030-base/arckhe-/\">AI Consultant</a>: for the owner and the board",
+          "<a href=\"https://linnoff88-dev.github.io/arckhe-prof2030-base/arckhe-/\">AI Auditor</a>: risk assessment and triage",
+          "<a href=\"https://linnoff88-dev.github.io/arckhe-prof2030-base/arckhe-/\">AI Mentor</a>: managers who build",
+          "<a href=\"https://linnoff88-dev.github.io/arckhe-prof2030-base/arckhe-/\">AI Trainer</a>: teams and leaders",
+          "<a href=\"https://linnoff88-dev.github.io/arckhe-prof2030-base/arckhe-/\">Lab: Horizonte Distribuidora</a>"
         ]
       }
     ]
